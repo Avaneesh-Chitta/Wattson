@@ -20,7 +20,8 @@ Following are the core roles of the AI Agents
 10) Learning and Memory - Records lessons from completed studies and measured outcomes, and proposes new rules. 
 
 Update - 2: Dec 25th 2026
-The current architecture follows the below flowchart. 
+The current architecture follows the below flowchart. Electrical engineering agent actions have not been defined in this image. 
+The electrical engineering agent can access the python workspace autonomously, write code for the prompt given and report results. 
 <img width="2646" height="3296" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/ed7c34a6-ff06-49f5-b0ad-8e0d14e0dd62" />
 Updates yet to make - 
 Add parallelism for AI Agent orchestration.
