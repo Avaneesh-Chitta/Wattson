@@ -19,4 +19,12 @@ Following are the core roles of the AI Agents
 9) Report - Drafts the interconnection study report.
 10) Learning and Memory - Records lessons from completed studies and measured outcomes, and proposes new rules. 
 
-Update - 2:
+Update - 2: Dec 25th 2026
+The current architecture follows the below flowchart. 
+<img width="2646" height="3296" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/ed7c34a6-ff06-49f5-b0ad-8e0d14e0dd62" />
+Updates yet to make - 
+Add parallelism for AI Agent orchestration.
+Add error handling. 
+Add asynchronity.
+Add RAG memory. 
+Add external tools using MCP.
