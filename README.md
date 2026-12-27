@@ -2,6 +2,7 @@
 Project Wattson
 A human-gated team of AI Agents for power system integration of loads and sources. 
 Grid integration of loads and sources into a grid is often assumed to be as simple as connecting a plug and turning on the switch. While, we wish it was that simple; complex loads like electric vehicles, data centers and complex sources like PV and WES often have to go through a multi step process before getting integrated into the grid. 
+(The entire project has been coded by hand (NO GEN AI has been used for writing code directly, while help has been taken), Hence mistakes can appear in the code. Feel free to contribute).
 
 While the approach is quite straightforward, the question is - Can AI work together as a full stack team to deploy grid elements while ensuring that the power grid remains stable. 
 
@@ -17,3 +18,5 @@ Following are the core roles of the AI Agents
 8) Judge - Checks results if they are valid to the given network
 9) Report - Drafts the interconnection study report.
 10) Learning and Memory - Records lessons from completed studies and measured outcomes, and proposes new rules. 
+
+Update - 2:
